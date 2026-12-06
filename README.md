@@ -18,7 +18,7 @@
 
 ### Features
 
-Auto Product Discovery • Payment Processing • Multi-Currency • Async
+SOON
 
 ---
 
